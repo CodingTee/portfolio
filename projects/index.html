@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Tee Yi Xuan</title>
+  <meta name="description" content="Software engineering projects on GitHub (NEAT neural-evolution racing engine, BerthSide, NihongoAcademy, APU Auto Signer, Jyutping Popup, C#/Java systems) and Media projects by Tee Yi Xuan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">TYX</span>
+        <span>Tee Yi Xuan</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a class="active" href="./index.html">Projects</a></li>
+          <li><a href="../education/index.html">Education</a></li>
+          <li><a href="../experience/index.html">Experience</a></li>
+          <li><a href="../finance/index.html">Finance</a></li>
+          <li><a href="../certifications/index.html">Certifications</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm desktop-only" href="../assets/docs/Tee-Yi-Xuan-Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
+        <button class="icon-btn menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" data-mobile-nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a class="active" href="./index.html">Projects</a></li>
+        <li><a href="../education/index.html">Education</a></li>
+        <li><a href="../experience/index.html">Experience</a></li>
+        <li><a href="../finance/index.html">Finance</a></li>
+        <li><a href="../certifications/index.html">Certifications</a></li>
+        <li><a href="../assets/docs/Tee-Yi-Xuan-Resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Projects</span></div>
+        <h1>Software Engineering &amp; Media Projects</h1>
+        <p>Production utilities, AI &amp; neuroevolution engines, full-stack web &amp; mobile applications, and digital media channels. Browse full source code on GitHub.</p>
+        <div style="margin-top:18px;">
+          <a class="btn btn-primary" href="https://github.com/CodingTee" target="_blank" rel="noopener">Visit GitHub Profile (github.com/CodingTee) &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Software Engineering Portfolio</h2>
+            <p>Filter by domain to inspect AI engines, web/mobile apps, and desktop systems.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter software projects">
+          <button class="filter-pill active" data-filter="all">All Projects (8)</button>
+          <button class="filter-pill" data-filter="ai">AI &amp; Automation</button>
+          <button class="filter-pill" data-filter="web-mobile">Web &amp; Mobile</button>
+          <button class="filter-pill" data-filter="desktop-game">Desktop Systems &amp; Games</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="project-card" data-category="ai">
+            <span class="project-category">AI &amp; Neural Evolution</span>
+            <h3>NEAT Autonomous Racing Engine</h3>
+            <p>A multi-track NEAT neural-evolution engine wrapped in a playable Python racing game. Cars are driven by neural networks whose topology and weights evolve from scratch (starting with zero hidden neurons and no connections), featuring a live HUD rendering the current leader's neural network in real time.</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">NEAT</span>
+              <span class="tag">Neuroevolution</span>
+              <span class="tag">Live HUD</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <span class="project-category">AI &amp; Enterprise Automation</span>
+            <h3>BerthSide &mdash; Shipping Email &amp; Document Verification Hub</h3>
+            <p>Enterprise shipping operations hub combining an OAuth email gateway, source trust matrix filtering, attachment security gate, and an auditable OCR / LLM / rule-based engine comparing Shipping Instructions against Bills of Lading (1.0000 official scorer accuracy across 520 emails).</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">OCR</span>
+              <span class="tag">LLM / Ollama</span>
+              <span class="tag">OAuth / SMTP</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web-mobile">
+            <span class="project-category">Full-Stack Web Application</span>
+            <h3>NihongoAcademy</h3>
+            <p>Full-stack Japanese learning web platform built on ASP.NET Core 8 MVC with Entity Framework Core, ASP.NET Identity authentication, and SQL Server persistence.</p>
+            <div class="tag-list">
+              <span class="tag">ASP.NET Core 8</span>
+              <span class="tag">C#</span>
+              <span class="tag">EF Core</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web-mobile">
+            <span class="project-category">Android / Cross-Platform Mobile</span>
+            <h3>APU Auto Signer</h3>
+            <p>Lightweight Flutter mobile app for multi-account batch attendance signing at APU using Microsoft OAuth WebView login, encrypted local SQLite credential storage, and GraphQL API integration.</p>
+            <div class="tag-list">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Android</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">GraphQL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="desktop-game">
+            <span class="project-category">Desktop Utility &amp; OCR</span>
+            <h3>Jyutping Popup</h3>
+            <p>Quiet system-tray Windows desktop utility displaying per-character Cantonese Jyutping romanization next to highlighted Chinese text, plus an offline screenshot OCR pipeline for images, scanned PDFs, and video frames.</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">C#</span>
+              <span class="tag">Offline OCR</span>
+              <span class="tag">Windows Tray</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="desktop-game">
+            <span class="project-category">Desktop Enterprise System</span>
+            <h3>APU Internship Management System</h3>
+            <p>Multi-role Windows desktop application connecting students, company HR, university supervisors, and administrators across the complete internship lifecycle through a shared SQL Server LocalDB database.</p>
+            <div class="tag-list">
+              <span class="tag">C#</span>
+              <span class="tag">WinForms</span>
+              <span class="tag">.NET</span>
+              <span class="tag">SQL Server LocalDB</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="desktop-game">
+            <span class="project-category">Desktop OOP System</span>
+            <h3>APU-ASC &mdash; Automotive Service Centre System</h3>
+            <p>Full-featured multi-role Java Swing desktop management system (~19.7K LOC, 55 source files) handling appointments, technician dispatch, payments, VIP loyalty, vehicle health records, and inventory with flat-file persistence.</p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Swing</span>
+              <span class="tag">OOP Architecture</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="desktop-game">
+            <span class="project-category">2D Game Development</span>
+            <h3>The Last Ingredient</h3>
+            <p>Immersive 2D narrative cooking adventure game built with Python and the Arcade 3.x engine, featuring multi-act story progression and interactive gameplay mechanics.</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Arcade 3.x</span>
+              <span class="tag">Game Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-top:1px solid var(--border);">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Media &amp; Content Projects</h2>
+            <p>Independent digital publishing, motion graphics, and product showcases.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <a class="nav-card" href="https://space.bilibili.com/1805300898?spm_id_from=333.788.0.0" target="_blank" rel="noopener">
+            <div>
+              <span class="badge">2,000+ Followers</span>
+              <h3>BiliBili Channel</h3>
+              <p>Monetized digital content channel showcasing animation, editing, and creative multimedia work.</p>
+            </div>
+            <span class="nav-card-link">Open BiliBili Profile &rarr;</span>
+          </a>
+
+          <a class="nav-card" href="https://www.youtube.com/@gaysonanimation" target="_blank" rel="noopener">
+            <div>
+              <span class="badge">Video &amp; Animation</span>
+              <h3>YouTube Channel</h3>
+              <p>Original animation and creative video productions at @gaysonanimation.</p>
+            </div>
+            <span class="nav-card-link">Open YouTube Profile &rarr;</span>
+          </a>
+
+          <a class="nav-card" href="https://www.facebook.com/share/v/18wa57bbQz/" target="_blank" rel="noopener">
+            <div>
+              <span class="badge">Brand Showcase</span>
+              <h3>Huawei MatePad Pro 12.2 Showcases</h3>
+              <p>Featured flagship product demonstration highlighting creative workflows on Huawei MatePad Pro 12.2.</p>
+            </div>
+            <span class="nav-card-link">Watch Showcase &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Tee Yi Xuan</div>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../education/index.html">Education</a>
+        <a href="../experience/index.html">Experience</a>
+        <a href="../finance/index.html">Finance</a>
+        <a href="../certifications/pcil/index.html">PCIL Cert</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
