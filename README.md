@@ -21,8 +21,3 @@ python -m http.server 8080
 ```
 
 Open `http://localhost:8080/` in your browser.
-
-## Deploy on Render
-
-1. Create a new **Static Site** on [Render](https://dashboard.render.com/) and connect this repository.
-2. Leave **Build Command** blank and set **Publish Directory** to `./` (or deploy via `render.yaml`).
