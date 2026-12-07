@@ -7,7 +7,8 @@ Personal portfolio website and standalone credential verification pages for **Te
 ## Pages
 
 - [Home](https://teeyixuan.onrender.com/) (`/`) — Overview, featured highlights, technical skills & contact
-- [Projects](https://teeyixuan.onrender.com/projects/) (`/projects/`) — Software engineering portfolio (filterable) & media channels
+- [Projects](https://teeyixuan.onrender.com/projects/) (`/projects/`) — 11 open-source GitHub software projects (filterable) & hands-on systems/device exploration
+- [Media](https://teeyixuan.onrender.com/media/) (`/media/`) — Standalone media & content portfolio (BiliBili, YouTube, Huawei showcase)
 - [Education](https://teeyixuan.onrender.com/education/) (`/education/`) — APU BSc Computer Science (Hons) (AI), CGPA 3.9/4.0 & results overview
 - [Experience](https://teeyixuan.onrender.com/experience/) (`/experience/`) — Huawei Technologies Brand Consultant experience & gallery
 - [Finance](https://teeyixuan.onrender.com/finance/) (`/finance/`) — Independent US Equities & Forex trading track record

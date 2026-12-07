@@ -1378,7 +1378,7 @@ a.project-card:hover .project-card-arrow {
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1040px) {
   .nav-links,
   .desktop-only {
     display: none;
