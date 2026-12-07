@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Tee Yi Xuan</title>
-  <meta name="description" content="Software engineering projects on GitHub (NEAT neural-evolution racing engine, BerthSide, NihongoAcademy, APU Auto Signer, Jyutping Popup, C#/Java systems) and Media projects by Tee Yi Xuan." />
+  <meta name="description" content="Software engineering projects on GitHub (Cyber Racer Simulator NEAT engine, BerthSide, AWS Serverless Clinic hackathon, Employee Attrition Insights, NihongoAcademy, Jyutping Popup, C#/Java systems) and Media projects by Tee Yi Xuan." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -65,56 +65,132 @@
         <div class="section-head">
           <div>
             <h2>Software Engineering Portfolio</h2>
-            <p>Filter by domain to inspect AI engines, web/mobile apps, and desktop systems.</p>
+            <p>Click any GitHub project card to open its repository directly, or filter by domain.</p>
           </div>
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter software projects">
-          <button class="filter-pill active" data-filter="all">All Projects (8)</button>
-          <button class="filter-pill" data-filter="ai">AI &amp; Automation</button>
-          <button class="filter-pill" data-filter="web-mobile">Web &amp; Mobile</button>
-          <button class="filter-pill" data-filter="desktop-game">Desktop Systems &amp; Games</button>
+          <button class="filter-pill active" data-filter="all">All Projects (10)</button>
+          <button class="filter-pill" data-filter="ai">AI, Cloud &amp; Data (4)</button>
+          <button class="filter-pill" data-filter="web-mobile">Web &amp; Mobile (2)</button>
+          <button class="filter-pill" data-filter="desktop-game">Desktop Systems &amp; Games (4)</button>
         </div>
 
         <div class="grid-2">
-          <article class="project-card" data-category="ai">
-            <span class="project-category">AI &amp; Neural Evolution</span>
-            <h3>NEAT Autonomous Racing Engine</h3>
-            <p>A multi-track NEAT neural-evolution engine wrapped in a playable Python racing game. Cars are driven by neural networks whose topology and weights evolve from scratch (starting with zero hidden neurons and no connections), featuring a live HUD rendering the current leader's neural network in real time.</p>
+          <a class="project-card" href="https://github.com/CodingTee/Cyber-Racer-Simulator" target="_blank" rel="noopener" data-category="ai">
+            <div class="project-card-top">
+              <span class="project-category">AI &amp; Neural Evolution</span>
+            </div>
+            <h3>Cyber Racer Simulator &mdash; NEAT Autonomous Racing Engine</h3>
+            <p>Multi-track NEAT neuroevolution racing game in Python where no car is scripted. Networks start with zero hidden neurons, evolve topology &amp; weights from 7 LiDAR rays across four circuits with custom fitness functions, and render the live leader's neural network HUD while letting you race the champion.</p>
             <div class="tag-list">
               <span class="tag">Python</span>
               <span class="tag">NEAT</span>
               <span class="tag">Neuroevolution</span>
+              <span class="tag">7-Ray LiDAR</span>
               <span class="tag">Live HUD</span>
             </div>
-          </article>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/Cyber-Racer-Simulator
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
 
-          <article class="project-card" data-category="ai">
-            <span class="project-category">AI &amp; Enterprise Automation</span>
+          <a class="project-card" href="https://github.com/CodingTee/berthside" target="_blank" rel="noopener" data-category="ai">
+            <div class="project-card-top">
+              <span class="project-category">AI &amp; Enterprise Automation</span>
+            </div>
             <h3>BerthSide &mdash; Shipping Email &amp; Document Verification Hub</h3>
-            <p>Enterprise shipping operations hub combining an OAuth email gateway, source trust matrix filtering, attachment security gate, and an auditable OCR / LLM / rule-based engine comparing Shipping Instructions against Bills of Lading (1.0000 official scorer accuracy across 520 emails).</p>
+            <p>Enterprise shipping operations hub combining an OAuth email gateway, source trust matrix filtering, attachment security gate, and an auditable OCR / LLM / rule-based engine comparing seven key fields between Shipping Instructions and Bills of Lading (1.0000 official scorer accuracy across 520 emails).</p>
             <div class="tag-list">
               <span class="tag">Python</span>
               <span class="tag">OCR</span>
               <span class="tag">LLM / Ollama</span>
               <span class="tag">OAuth / SMTP</span>
             </div>
-          </article>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/berthside
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
 
-          <article class="project-card" data-category="web-mobile">
-            <span class="project-category">Full-Stack Web Application</span>
+          <a class="project-card" href="https://github.com/CodingTee/AWS-Serverless-Clinic" target="_blank" rel="noopener" data-category="ai">
+            <div class="project-card-top">
+              <span class="project-category">Cloud Serverless &amp; Generative AI</span>
+              <span class="badge badge-amber project-badge">AWS Hackathon</span>
+            </div>
+            <h3>AWS Serverless Clinic</h3>
+            <p>AWS Hackathon entry: multi-role clinic management system with a zero-credential Python Tkinter client communicating through Amazon Cognito, API Gateway, Lambda (pure-stdlib RS256 JWT verification), 8 DynamoDB tables, and Amazon Bedrock AI consultation &mdash; plus a full offline demo mode.</p>
+            <div class="tag-list">
+              <span class="tag">AWS Lambda</span>
+              <span class="tag">DynamoDB</span>
+              <span class="tag">Amazon Bedrock</span>
+              <span class="tag">Cognito / API Gateway</span>
+              <span class="tag">Python</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/AWS-Serverless-Clinic
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://github.com/CodingTee/Employee-Attrition-Insights" target="_blank" rel="noopener" data-category="ai">
+            <div class="project-card-top">
+              <span class="project-category">Data Science &amp; Machine Learning</span>
+            </div>
+            <h3>Employee Attrition Insights</h3>
+            <p>End-to-end HR attrition analysis and ML prediction pipeline in R across 2,000 employees &times; 35 attributes using an <em>Observe &rarr; Drill-Down &rarr; Validate</em> framework (ANOVA, Chi-square, Welch t-test), SMOTE balancing, Random Forest, Decision Tree rules, and a 0&ndash;100 K-Means risk-scoring system.</p>
+            <div class="tag-list">
+              <span class="tag">R</span>
+              <span class="tag">Random Forest</span>
+              <span class="tag">SMOTE</span>
+              <span class="tag">K-Means</span>
+              <span class="tag">Statistical EDA</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/Employee-Attrition-Insights
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://github.com/CodingTee/NihongoAcademy" target="_blank" rel="noopener" data-category="web-mobile">
+            <div class="project-card-top">
+              <span class="project-category">Full-Stack Web Application</span>
+            </div>
             <h3>NihongoAcademy</h3>
-            <p>Full-stack Japanese learning web platform built on ASP.NET Core 8 MVC with Entity Framework Core, ASP.NET Identity authentication, and SQL Server persistence.</p>
+            <p>Full-stack Japanese learning web platform built on ASP.NET Core 8 MVC with Entity Framework Core, ASP.NET Identity authentication, SQL Server persistence, mastery-gated lessons, SM-2 spaced repetition, quizzes, and an admin CMS.</p>
             <div class="tag-list">
               <span class="tag">ASP.NET Core 8</span>
               <span class="tag">C#</span>
               <span class="tag">EF Core</span>
               <span class="tag">SQL Server</span>
+              <span class="tag">SM-2 SRS</span>
             </div>
-          </article>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/NihongoAcademy
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
 
           <article class="project-card" data-category="web-mobile">
-            <span class="project-category">Android / Cross-Platform Mobile</span>
+            <div class="project-card-top">
+              <span class="project-category">Android / Cross-Platform Mobile</span>
+            </div>
             <h3>APU Auto Signer</h3>
             <p>Lightweight Flutter mobile app for multi-account batch attendance signing at APU using Microsoft OAuth WebView login, encrypted local SQLite credential storage, and GraphQL API integration.</p>
             <div class="tag-list">
@@ -124,22 +200,36 @@
               <span class="tag">SQLite</span>
               <span class="tag">GraphQL</span>
             </div>
-          </article>
-
-          <article class="project-card" data-category="desktop-game">
-            <span class="project-category">Desktop Utility &amp; OCR</span>
-            <h3>Jyutping Popup</h3>
-            <p>Quiet system-tray Windows desktop utility displaying per-character Cantonese Jyutping romanization next to highlighted Chinese text, plus an offline screenshot OCR pipeline for images, scanned PDFs, and video frames.</p>
-            <div class="tag-list">
-              <span class="tag">Python</span>
-              <span class="tag">C#</span>
-              <span class="tag">Offline OCR</span>
-              <span class="tag">Windows Tray</span>
+            <div class="project-card-footer is-private">
+              <span class="project-card-footer-label">Private Repository</span>
             </div>
           </article>
 
-          <article class="project-card" data-category="desktop-game">
-            <span class="project-category">Desktop Enterprise System</span>
+          <a class="project-card" href="https://github.com/CodingTee/jyutping-popup" target="_blank" rel="noopener" data-category="desktop-game">
+            <div class="project-card-top">
+              <span class="project-category">Desktop Utility &amp; OCR</span>
+            </div>
+            <h3>Jyutping Popup</h3>
+            <p>Quiet system-tray Windows desktop utility displaying per-character Cantonese Jyutping romanization next to highlighted Chinese text, plus a fully offline screenshot OCR pipeline for images, scanned PDFs, and video frames.</p>
+            <div class="tag-list">
+              <span class="tag">C# / WPF</span>
+              <span class="tag">Offline OCR</span>
+              <span class="tag">Windows Tray</span>
+              <span class="tag">Cantonese NLP</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/jyutping-popup
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://github.com/CodingTee/APUInternshipSystem" target="_blank" rel="noopener" data-category="desktop-game">
+            <div class="project-card-top">
+              <span class="project-category">Desktop Enterprise System</span>
+            </div>
             <h3>APU Internship Management System</h3>
             <p>Multi-role Windows desktop application connecting students, company HR, university supervisors, and administrators across the complete internship lifecycle through a shared SQL Server LocalDB database.</p>
             <div class="tag-list">
@@ -148,10 +238,19 @@
               <span class="tag">.NET</span>
               <span class="tag">SQL Server LocalDB</span>
             </div>
-          </article>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/APUInternshipSystem
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
 
-          <article class="project-card" data-category="desktop-game">
-            <span class="project-category">Desktop OOP System</span>
+          <a class="project-card" href="https://github.com/CodingTee/APU-Automotive-Service-Center" target="_blank" rel="noopener" data-category="desktop-game">
+            <div class="project-card-top">
+              <span class="project-category">Desktop OOP System</span>
+            </div>
             <h3>APU-ASC &mdash; Automotive Service Centre System</h3>
             <p>Full-featured multi-role Java Swing desktop management system (~19.7K LOC, 55 source files) handling appointments, technician dispatch, payments, VIP loyalty, vehicle health records, and inventory with flat-file persistence.</p>
             <div class="tag-list">
@@ -159,18 +258,34 @@
               <span class="tag">Swing</span>
               <span class="tag">OOP Architecture</span>
             </div>
-          </article>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/APU-Automotive-Service-Center
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
 
-          <article class="project-card" data-category="desktop-game">
-            <span class="project-category">2D Game Development</span>
+          <a class="project-card" href="https://github.com/CodingTee/The-Last-Ingredient" target="_blank" rel="noopener" data-category="desktop-game">
+            <div class="project-card-top">
+              <span class="project-category">2D Game Development</span>
+            </div>
             <h3>The Last Ingredient</h3>
-            <p>Immersive 2D narrative cooking adventure game built with Python and the Arcade 3.x engine, featuring multi-act story progression and interactive gameplay mechanics.</p>
+            <p>Immersive 2D narrative cooking adventure across four historical eras built with Python and the Arcade 3.x engine, uncovering a causal time-loop mystery through memory and culinary choices.</p>
             <div class="tag-list">
               <span class="tag">Python</span>
               <span class="tag">Arcade 3.x</span>
               <span class="tag">Game Design</span>
             </div>
-          </article>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/The-Last-Ingredient
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>

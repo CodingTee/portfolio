@@ -808,6 +808,7 @@ main {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 24px 26px;
+  color: var(--text);
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -816,10 +817,28 @@ main {
   transform: translateY(-2px);
   border-color: var(--accent);
   box-shadow: var(--shadow-md);
+  color: var(--text);
+}
+
+a.project-card {
+  cursor: pointer;
+}
+
+a.project-card:hover {
+  transform: translateY(-3px);
 }
 
 .project-card.hidden {
   display: none;
+}
+
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
 }
 
 .project-category {
@@ -829,7 +848,11 @@ main {
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: var(--accent);
-  margin-bottom: 8px;
+}
+
+.project-badge {
+  padding: 2px 9px;
+  font-size: 0.68rem;
 }
 
 .project-card h3 {
@@ -843,6 +866,49 @@ main {
   color: var(--text-muted);
   font-size: 0.92rem;
   flex: 1;
+}
+
+.project-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.project-card-footer-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.project-card-footer svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.project-card-arrow {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+a.project-card:hover .project-card-arrow {
+  transform: translate(2px, -2px);
+}
+
+.project-card-footer.is-private {
+  color: var(--text-faint);
 }
 
 /* Filter Pills */
