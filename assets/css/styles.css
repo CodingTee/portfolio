@@ -907,10 +907,6 @@ a.project-card:hover .project-card-arrow {
   transform: translate(2px, -2px);
 }
 
-.project-card-footer.is-private {
-  color: var(--text-faint);
-}
-
 /* Filter Pills */
 .filter-bar {
   display: flex;
