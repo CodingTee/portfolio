@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Tee Yi Xuan</title>
-  <meta name="description" content="Software engineering projects on GitHub (Cyber Racer Simulator NEAT engine, BerthSide, AWS Serverless Clinic hackathon, Employee Attrition Insights, NihongoAcademy, Jyutping Popup, C#/Java systems) and Media projects by Tee Yi Xuan." />
+  <meta name="description" content="11 open-source software engineering projects on GitHub (x86-32 Assembly kiosk, Cyber Racer NEAT engine, BerthSide, AWS Serverless Clinic, Employee Attrition Insights, NihongoAcademy, Jyutping Popup, C#/Java systems), hands-on Linux/mobile tinkering, and Media projects by Tee Yi Xuan." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -70,10 +70,10 @@
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter software projects">
-          <button class="filter-pill active" data-filter="all">All Projects (10)</button>
+          <button class="filter-pill active" data-filter="all">All Projects (11)</button>
           <button class="filter-pill" data-filter="ai">AI, Cloud &amp; Data (4)</button>
           <button class="filter-pill" data-filter="web-mobile">Web &amp; Mobile (2)</button>
-          <button class="filter-pill" data-filter="desktop-game">Desktop Systems &amp; Games (4)</button>
+          <button class="filter-pill" data-filter="desktop-game">Systems, Desktop &amp; Games (5)</button>
         </div>
 
         <div class="grid-2">
@@ -210,6 +210,28 @@
             </div>
           </a>
 
+          <a class="project-card" href="https://github.com/CodingTee/asm-cinema-kiosk" target="_blank" rel="noopener" data-category="desktop-game">
+            <div class="project-card-top">
+              <span class="project-category">Low-Level Systems &amp; Assembly</span>
+            </div>
+            <h3>A.S.M. Cinema Kiosk &mdash; Pure x86-32 Linux Assembly</h3>
+            <p>Interactive cinema management &amp; ticketing kiosk built in 3,357 lines of pure 32-bit x86 NASM Assembly for Linux ELF32 &mdash; zero libc dependencies, direct <code>int 0x80</code> kernel syscalls, ANSI TUI, 4&times;5 2D seat matrix, E-Ticket gate scanner, supervisor telemetry, and receipt file export.</p>
+            <div class="tag-list">
+              <span class="tag">x86-32 Assembly</span>
+              <span class="tag">NASM</span>
+              <span class="tag">Linux Syscalls</span>
+              <span class="tag">Zero libc</span>
+              <span class="tag">ANSI TUI</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-card-footer-label">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                CodingTee/asm-cinema-kiosk
+              </span>
+              <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
           <a class="project-card" href="https://github.com/CodingTee/jyutping-popup" target="_blank" rel="noopener" data-category="desktop-game">
             <div class="project-card-top">
               <span class="project-category">Desktop Utility &amp; OCR</span>
@@ -291,6 +313,65 @@
               <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
             </div>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-top:1px solid var(--border);">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Hands-On Systems &amp; Device Exploration</h2>
+            <p>Practical Linux networking, wearable development, and Android internals experiments beyond coursework.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="lab-card">
+            <span class="project-category">Linux Networking &amp; Self-Hosting</span>
+            <h3>Ubuntu &amp; Rocky Linux Private Intranet</h3>
+            <p>Configured Ubuntu and Rocky Linux environments into a routed private intranet where machines communicate seamlessly and cross-access privately hosted internal websites.</p>
+            <div class="tag-list">
+              <span class="tag">Ubuntu</span>
+              <span class="tag">Rocky Linux</span>
+              <span class="tag">Private LAN</span>
+              <span class="tag">Self-Hosted Web</span>
+            </div>
+          </div>
+
+          <div class="lab-card">
+            <span class="project-category">Wearable Development</span>
+            <h3>HarmonyOS Smartwatch Mini-Game Sideloading</h3>
+            <p>Worked with DevEco Studio to build, package, and deploy custom mini-game applications directly onto a Huawei smartwatch for on-device testing.</p>
+            <div class="tag-list">
+              <span class="tag">DevEco Studio</span>
+              <span class="tag">HarmonyOS</span>
+              <span class="tag">Huawei Watch</span>
+            </div>
+          </div>
+
+          <div class="lab-card">
+            <span class="project-category">Android System Internals</span>
+            <h3>Bootloader Unlocking &amp; Magisk Root</h3>
+            <p>Unlocked smartphone bootloaders, obtained root privileges, and flashed Magisk to inspect system partitions, manage modules, and deepen hands-on Android OS understanding.</p>
+            <div class="tag-list">
+              <span class="tag">Bootloader</span>
+              <span class="tag">Root</span>
+              <span class="tag">Magisk</span>
+              <span class="tag">Android OS</span>
+            </div>
+          </div>
+
+          <div class="lab-card">
+            <span class="project-category">ADB &amp; Mobile Provisioning</span>
+            <h3>Huawei GMS &amp; Official Google Play via ADB</h3>
+            <p>Leveraged low-level system installation pathways and ADB workflows to provision official Google Play Store services cleanly onto Huawei handsets.</p>
+            <div class="tag-list">
+              <span class="tag">ADB</span>
+              <span class="tag">GMS</span>
+              <span class="tag">Google Play</span>
+              <span class="tag">System Debugging</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

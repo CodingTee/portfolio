@@ -511,10 +511,83 @@ main {
 }
 
 .hero-summary {
-  margin: 0 0 26px;
+  margin: 0 0 18px;
   color: var(--text-muted);
   font-size: 1rem;
   max-width: 60ch;
+}
+
+.availability-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin: 0 0 22px;
+  padding: 11px 15px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.availability-strip strong {
+  color: var(--text);
+}
+
+.availability-strip .avail-dates {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.availability-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  margin-bottom: 18px;
+  padding: 18px 22px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--accent-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.availability-banner h3 {
+  margin: 0 0 4px;
+  font-size: 1.04rem;
+}
+
+.availability-banner p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.lab-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.lab-card h3 {
+  margin: 6px 0 8px;
+  font-size: 1.06rem;
+  line-height: 1.3;
+}
+
+.lab-card p {
+  margin: 0 0 14px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  flex: 1;
 }
 
 .hero-cta {
